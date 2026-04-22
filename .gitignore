@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Local config and secrets
+appsettings.json
+!appsettings.example.json
+
+# Generated vector store data
+Data/*
+!Data/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
