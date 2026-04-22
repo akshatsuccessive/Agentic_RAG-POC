@@ -9,7 +9,6 @@ obj/
 *.suo
 
 # Local config and secrets
-appsettings.json
 !appsettings.example.json
 
 # Generated vector store data
